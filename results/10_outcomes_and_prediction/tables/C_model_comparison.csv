@@ -1,0 +1,5 @@
+model,features,ROC_AUC,avg_precision,base_rate,top_decile_rematch_rate,top_decile_lift,train_seconds
+1. in-game (boosted trees),14,0.6435,0.2424,0.159,0.2802,1.7616,13.3089
+2. + context (boosted trees),21,0.7433,0.4039,0.159,0.5153,3.2396,14.5898
+3. + player history (boosted trees),24,0.8319,0.5049,0.159,0.5711,3.5905,18.3449
+3. + player history (logistic regression),24,0.8004,0.4587,0.159,0.5404,3.3974,2.9914

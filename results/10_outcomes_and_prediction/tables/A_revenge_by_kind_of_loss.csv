@@ -1,0 +1,15 @@
+previous loss,situation,n,mean,ci
+any loss,revenge rematch (same opponent),908687,0.00926,0.00097
+any loss,new opponent,2829311,0.00557,0.00055
+lost on time,revenge rematch (same opponent),150001,0.01428,0.00241
+lost on time,new opponent,594630,0.00703,0.00121
+checkmated,revenge rematch (same opponent),291348,0.00759,0.00171
+checkmated,new opponent,801459,0.00705,0.00104
+resigned,revenge rematch (same opponent),467334,0.00869,0.00135
+resigned,new opponent,1433181,0.00414,0.00078
+lost a winning position,revenge rematch (same opponent),154501,0.02087,0.00238
+lost a winning position,new opponent,485961,0.012,0.00134
+early queen blunder,revenge rematch (same opponent),15105,-0.00118,0.0073
+early queen blunder,new opponent,46630,-0.00547,0.00424
+upset loss (to ≥100 lower),revenge rematch (same opponent),65385,-0.03612,0.00356
+upset loss (to ≥100 lower),new opponent,184775,0.00045,0.00214

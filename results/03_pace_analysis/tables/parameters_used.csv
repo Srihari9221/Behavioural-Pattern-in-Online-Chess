@@ -1,0 +1,10 @@
+,value,meaning
+fast_ratio,0.5,a move is fast if time < fast_ratio x mover's median
+run_len,3.0,fast moves in a row that make an event
+window,3.0,reactor moves in each before/after window
+min_plies,20.0,minimum half-moves in a game
+min_timed_moves,10.0,minimum timed moves per side
+min_median_s,2.0,minimum median move time (s) for both players
+pressure_frac,0.1,drop if reactor clock < this share of base time
+opening_end,10.0,last move number of the opening
+middlegame_end,30.0,last move number of the middlegame

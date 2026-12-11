@@ -1,0 +1,4 @@
+,players,score_vs_expected,draw_rate,pace_index,time_trouble_share,timeout_loss_rate,timeout_win_rate,mate_win_share,resign_loss_share,avg_moves,lost_winning_rate,queen_blunder_rate,opening_entropy,new_opening_rate,rematch_after_loss,stop_after_loss,games_per_session,tilt,pace_reaction,mean_elo,games,share_blitz
+0,13754,0.0028,0.0376,0.3303,0.0083,0.0473,0.0658,0.3359,0.5898,30.4612,0.1634,0.1406,3.8067,0.3339,0.0662,0.5479,2.312,-0.0076,-0.8908,1419.6996,67.4058,0.0215
+1,8950,0.0081,0.052,0.3278,0.0158,0.0446,0.0733,0.2569,0.6109,35.2514,0.1458,0.113,3.7461,0.2455,0.2112,0.241,4.8961,0.0112,-0.9438,1621.4552,110.0146,0.0189
+2,6828,-0.0079,0.0397,0.4784,0.0415,0.1544,0.0779,0.3487,0.3351,31.8299,0.2125,0.158,3.776,0.3315,0.0957,0.4844,2.6726,0.0053,-0.7859,1407.9849,69.254,0.0249

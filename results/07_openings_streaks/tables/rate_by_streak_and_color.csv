@@ -1,0 +1,7 @@
+color,streak_state,n,rate_%,ci_low_%,ci_high_%
+black,no streak,2224805,23.4795,23.4238,23.5352
+black,win streak,1032201,23.0827,23.0014,23.164
+black,loss streak,982106,24.3303,24.2454,24.4151
+white,no streak,2229502,20.6754,20.6222,20.7285
+white,win streak,1009783,20.4475,20.3688,20.5261
+white,loss streak,1003950,21.3215,21.2414,21.4016

@@ -1,0 +1,10 @@
+format,session_streak_state,n,rate_%,ci_low_%,ci_high_%
+Blitz,no streak,4527335,21.5732,21.5353,21.6111
+Blitz,win streak,950548,19.495,19.4153,19.5746
+Blitz,loss streak,825366,20.0177,19.9313,20.104
+Rapid,no streak,1425741,25.1195,25.0483,25.1907
+Rapid,win streak,233619,22.9288,22.7583,23.0993
+Rapid,loss streak,196326,23.9189,23.7302,24.1076
+Classical,no streak,260375,29.8036,29.6279,29.9792
+Classical,win streak,35284,27.1681,26.704,27.6323
+Classical,loss streak,27753,28.8365,28.3036,29.3695

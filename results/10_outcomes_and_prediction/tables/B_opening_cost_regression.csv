@@ -1,0 +1,8 @@
+,coef_pp,ci_low,ci_high,p_value
+unfamiliar,-0.4669,-0.7038,-0.23,0.0001
+loss_streak,1.0908,0.8945,1.2871,0.0
+win_streak,-0.9647,-1.1559,-0.7734,0.0
+unfamiliar_x_loss_streak,0.1585,-0.2528,0.5698,0.45
+unfamiliar_x_win_streak,-0.1925,-0.6039,0.2188,0.359
+black,-3.7098,-3.8489,-3.5707,0.0
+log_history,-0.2588,-0.3814,-0.1363,0.0

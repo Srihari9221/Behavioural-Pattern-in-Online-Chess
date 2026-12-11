@@ -1,0 +1,7 @@
+format,opening,n,mean,ci
+Blitz,familiar,4976031,0.00025,0.00042
+Blitz,unfamiliar,1327218,-0.00629,0.00081
+Rapid,familiar,1397022,0.00107,0.00079
+Rapid,unfamiliar,458664,-0.00188,0.00137
+Classical,familiar,228222,0.00606,0.00194
+Classical,unfamiliar,95190,0.00697,0.003

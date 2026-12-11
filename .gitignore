@@ -1,0 +1,7 @@
+data/raw/*
+data/parsed/*
+data/features/*
+!data/*/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

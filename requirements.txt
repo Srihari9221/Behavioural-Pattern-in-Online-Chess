@@ -1,0 +1,15 @@
+# SI 671 chess project - Python packages
+# Install with:  pip install -r requirements.txt
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14.0
+scipy>=1.10
+statsmodels>=0.14
+scikit-learn>=1.3
+matplotlib>=3.7
+chess>=1.10          # python-chess (board replay)
+tqdm>=4.65           # progress bars
+ipywidgets>=8.0      # progress bars inside Jupyter
+psutil>=5.9          # memory / disk checks
+jupyterlab>=4.0      # or classic "notebook"
+jinja2>=3.1          # table styling in notebooks

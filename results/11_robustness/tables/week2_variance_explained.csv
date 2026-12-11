@@ -1,0 +1,21 @@
+group,behaviour,eta2_type,r2_own_week1_value,kruskal_p
+blitz_specialists,RQ1: rematch after a loss,0.176,0.5841,0.0
+blitz_specialists,RQ2: pace reaction,0.0056,0.0042,0.0
+blitz_specialists,RQ3: new-opening rate,0.0498,0.3832,0.0
+blitz_specialists,games per session,0.152,0.6556,0.0
+blitz_specialists,opening variety,0.0053,0.5582,0.0
+blitz_specialists,pace index (clock use),0.2932,0.609,0.0
+blitz_specialists,quit after a loss,0.197,0.6427,0.0
+blitz_specialists,score vs expected,0.0015,0.0434,0.0
+blitz_specialists,tilt (after L − after W),0.0007,0.0,0.0
+blitz_specialists,timeout-loss rate,0.24,0.5448,0.0
+slower_format_players,RQ1: rematch after a loss,0.1136,0.4871,0.0
+slower_format_players,RQ2: pace reaction,0.0012,0.0065,0.0
+slower_format_players,RQ3: new-opening rate,0.0814,0.3046,0.0
+slower_format_players,games per session,0.1539,0.641,0.0
+slower_format_players,opening variety,0.0088,0.5064,0.0
+slower_format_players,pace index (clock use),0.2527,0.7399,0.0
+slower_format_players,quit after a loss,0.2304,0.6191,0.0
+slower_format_players,score vs expected,0.0008,0.0327,0.0027
+slower_format_players,tilt (after L − after W),0.0004,0.0,0.2434
+slower_format_players,timeout-loss rate,0.2263,0.3975,0.0

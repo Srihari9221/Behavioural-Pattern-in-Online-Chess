@@ -1,0 +1,4 @@
+,most distinctive features (z-score)
+0,"high stop_after_loss (+0.5), low games_per_session (-0.5), low avg_moves (-0.4), low time_trouble_share (-0.4)"
+1,"low stop_after_loss (-0.7), high games_per_session (+0.7), high avg_moves (+0.5), high rematch_after_loss (+0.5)"
+2,"high time_trouble_share (+1.3), high timeout_loss_rate (+1.3), high pace_index (+1.1), low resign_loss_share (-0.7)"

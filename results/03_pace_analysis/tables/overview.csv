@@ -1,0 +1,4 @@
+format,events,games,with_control_%,median_reactor_move_s,median_opp_fast_move_s,median_run_len
+Blitz,848903,712746,98.4,3.0,1.0,3.0
+Rapid,551077,404091,98.4,5.0,1.6666666666666667,3.0
+Classical,155006,99196,97.7,9.0,2.6666666666666665,3.0

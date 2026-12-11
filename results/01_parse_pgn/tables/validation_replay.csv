@@ -1,0 +1,4 @@
+format,games_checked,games_with_illegal_move,games_with_negative_time
+Classical,2000,0,0
+Rapid,2000,0,0
+Blitz,2000,0,0

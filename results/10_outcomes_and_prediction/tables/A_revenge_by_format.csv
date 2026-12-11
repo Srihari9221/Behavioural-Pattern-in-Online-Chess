@@ -1,0 +1,7 @@
+format,situation,n,mean,ci
+Blitz,new opponent,2070211,0.00532,0.00065
+Blitz,revenge rematch (same opponent),706286,0.00945,0.0011
+Rapid,new opponent,632767,0.00592,0.00117
+Rapid,revenge rematch (same opponent),175191,0.00824,0.00218
+Classical,new opponent,126333,0.00803,0.00257
+Classical,revenge rematch (same opponent),27210,0.01093,0.00545

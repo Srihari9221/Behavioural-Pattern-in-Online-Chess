@@ -1,0 +1,13 @@
+format,rating_group,peak_move,peak_rel_time
+Blitz,1200-1599,19,1.0875
+Blitz,1600-1999,21,1.1097
+Blitz,2000+,20,1.1722
+Blitz,<1200,16,1.1599
+Classical,1200-1599,18,0.555
+Classical,1600-1999,21,0.6829
+Classical,2000+,17,0.8687
+Classical,<1200,16,0.5292
+Rapid,1200-1599,21,0.8106
+Rapid,1600-1999,21,0.8501
+Rapid,2000+,19,0.9819
+Rapid,<1200,16,0.845

@@ -1,0 +1,61 @@
+group,behaviour,type,players,week2_mean,ci
+blitz_specialists,RQ1: rematch after a loss,0,13401,0.0998,0.00213
+blitz_specialists,RQ1: rematch after a loss,1,10437,0.27411,0.00405
+blitz_specialists,RQ1: rematch after a loss,2,9238,0.13994,0.00299
+blitz_specialists,RQ2: pace reaction,0,11144,-0.79193,0.01436
+blitz_specialists,RQ2: pace reaction,1,9017,-0.8242,0.0158
+blitz_specialists,RQ2: pace reaction,2,7259,-0.67834,0.01785
+blitz_specialists,RQ3: new-opening rate,0,13402,0.18818,0.00169
+blitz_specialists,RQ3: new-opening rate,1,10438,0.14403,0.00169
+blitz_specialists,RQ3: new-opening rate,2,9238,0.19569,0.00207
+blitz_specialists,games per session,0,13402,3.43912,0.03443
+blitz_specialists,games per session,1,10438,7.26631,0.11648
+blitz_specialists,games per session,2,9238,4.1033,0.05909
+blitz_specialists,opening variety,0,13402,3.67062,0.01146
+blitz_specialists,opening variety,1,10438,3.67445,0.01363
+blitz_specialists,opening variety,2,9238,3.78375,0.01348
+blitz_specialists,pace index (clock use),0,13399,0.44455,0.00148
+blitz_specialists,pace index (clock use),1,10437,0.44069,0.00148
+blitz_specialists,pace index (clock use),2,9238,0.57851,0.00242
+blitz_specialists,quit after a loss,0,13401,0.41577,0.00354
+blitz_specialists,quit after a loss,1,10437,0.19715,0.00291
+blitz_specialists,quit after a loss,2,9238,0.36747,0.00412
+blitz_specialists,score vs expected,0,13402,-0.001,0.00103
+blitz_specialists,score vs expected,1,10438,0.00193,0.00098
+blitz_specialists,score vs expected,2,9238,0.00448,0.0012
+blitz_specialists,tilt (after L − after W),0,11846,0.00752,0.00312
+blitz_specialists,tilt (after L − after W),1,10156,0.01804,0.0028
+blitz_specialists,tilt (after L − after W),2,8450,0.01261,0.00362
+blitz_specialists,timeout-loss rate,0,13402,0.07634,0.00107
+blitz_specialists,timeout-loss rate,1,10438,0.11568,0.00155
+blitz_specialists,timeout-loss rate,2,9238,0.1883,0.00209
+slower_format_players,RQ1: rematch after a loss,0,5682,0.07859,0.00266
+slower_format_players,RQ1: rematch after a loss,1,4325,0.19,0.0053
+slower_format_players,RQ1: rematch after a loss,2,2488,0.11937,0.00514
+slower_format_players,RQ2: pace reaction,0,5272,-0.86987,0.02669
+slower_format_players,RQ2: pace reaction,1,4236,-0.9242,0.02251
+slower_format_players,RQ2: pace reaction,2,2299,-0.84487,0.03533
+slower_format_players,RQ3: new-opening rate,0,5683,0.22968,0.00272
+slower_format_players,RQ3: new-opening rate,1,4325,0.16319,0.00273
+slower_format_players,RQ3: new-opening rate,2,2488,0.21217,0.00409
+slower_format_players,games per session,0,5683,2.61925,0.03308
+slower_format_players,games per session,1,4325,4.91036,0.10342
+slower_format_players,games per session,2,2488,3.29902,0.08129
+slower_format_players,opening variety,0,5683,3.68948,0.01618
+slower_format_players,opening variety,1,4325,3.5455,0.02212
+slower_format_players,opening variety,2,2488,3.61567,0.027
+slower_format_players,pace index (clock use),0,5681,0.34336,0.0027
+slower_format_players,pace index (clock use),1,4325,0.31878,0.00272
+slower_format_players,pace index (clock use),2,2488,0.47927,0.00455
+slower_format_players,quit after a loss,0,5682,0.50366,0.00541
+slower_format_players,quit after a loss,1,4325,0.26063,0.0051
+slower_format_players,quit after a loss,2,2488,0.41492,0.00842
+slower_format_players,score vs expected,0,5683,0.00165,0.00178
+slower_format_players,score vs expected,1,4325,0.00178,0.00172
+slower_format_players,score vs expected,2,2488,0.00627,0.00257
+slower_format_players,tilt (after L − after W),0,4455,0.00368,0.00571
+slower_format_players,tilt (after L − after W),1,4104,0.01083,0.00497
+slower_format_players,tilt (after L − after W),2,2123,0.00324,0.00793
+slower_format_players,timeout-loss rate,0,5683,0.05328,0.00148
+slower_format_players,timeout-loss rate,1,4325,0.04592,0.00145
+slower_format_players,timeout-loss rate,2,2488,0.1337,0.00348

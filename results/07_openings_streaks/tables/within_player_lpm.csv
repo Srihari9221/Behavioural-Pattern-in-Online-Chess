@@ -1,0 +1,5 @@
+,coef_pct_points,ci_low,ci_high,p_value
+streak_state_win streak,-0.181,-0.4751,0.1132,0.2279
+streak_state_loss streak,0.6898,0.3871,0.9924,0.0
+log_hist,-11.5597,-11.7863,-11.3332,0.0
+late_session,-0.2135,-0.4894,0.0624,0.1294

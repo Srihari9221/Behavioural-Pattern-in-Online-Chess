@@ -1,0 +1,12 @@
+,odds_ratio,ci_low,ci_high,p_value
+Intercept,4.9581,4.7631,5.161,0.0
+streak_state[T.win streak],0.9918,0.9751,1.0089,0.3461
+streak_state[T.loss streak],1.0538,1.036,1.0719,0.0
+format[T.Rapid],1.0279,1.0101,1.0459,0.002
+format[T.Classical],1.1375,1.0982,1.1781,0.0
+color[T.black],1.1913,1.1746,1.2082,0.0
+rating_group[T.1200-1599],0.825,0.8071,0.8432,0.0
+rating_group[T.1600-1999],0.7661,0.7488,0.7838,0.0
+rating_group[T.2000+],0.7422,0.7165,0.7688,0.0
+log_hist,0.4513,0.4467,0.4559,0.0
+late_session,1.0006,0.9853,1.0162,0.9402

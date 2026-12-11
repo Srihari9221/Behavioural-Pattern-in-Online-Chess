@@ -1,0 +1,4 @@
+format,White wins %,Draw %,Black wins %,time_forfeit_%,checkmate_%,resignation_%
+Blitz,49.7,4.3,46.1,25.9,26.1,44.4
+Rapid,49.9,4.3,45.8,14.5,29.3,52.2
+Classical,49.9,4.4,45.7,12.8,30.7,52.3

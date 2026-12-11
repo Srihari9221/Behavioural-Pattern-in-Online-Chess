@@ -1,0 +1,16 @@
+,Blitz,Rapid,Classical
+early_queen_blunder,1.165,1.277,1.549
+checkmated,1.125,1.193,1.335
+queen_blunder,1.068,1.108,1.166
+resigned,1.083,1.071,1.043
+lost_to_lower_rated,1.058,1.129,1.101
+reached_endgame,1.026,0.999,0.974
+lost_to_higher_rated,1.016,1.066,1.033
+lost_as_black,1.01,1.016,1.029
+long_game,1.027,0.933,0.813
+low_clock_at_end,0.967,0.767,0.384
+opponent_low_clock_at_end,0.962,0.762,0.412
+lost_winning_position,0.971,0.941,0.983
+short_game,0.92,0.991,1.075
+lost_on_time_while_ahead,0.854,0.555,0.051
+lost_on_time,0.727,0.355,0.043

@@ -1,0 +1,5 @@
+situation,n,win_rate,score,expected,perf_raw,perf_within,ci
+revenge rematch (same opponent),908687,0.42157,0.44393,0.43919,0.00473,0.00926,0.00097
+new opponent,2829311,0.46928,0.48965,0.49148,-0.00183,0.00557,0.00055
+rematch after winning (mirror),909025,0.53377,0.55613,0.56081,-0.00468,-0.01378,0.00097
+new opponent after winning,3159136,0.49616,0.51771,0.50901,0.0087,-0.00013,0.00052

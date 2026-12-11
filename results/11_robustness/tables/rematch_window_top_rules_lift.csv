@@ -1,0 +1,21 @@
+rules,antecedent,2,3,5,10,15
+all losses,checkmated & late_in_session & this_game_was_a_rematch,3.3449,3.3298,3.3215,3.3157,3.3137
+all losses,checkmated & short_game & this_game_was_a_rematch,3.2647,3.2495,3.2414,3.2375,3.2362
+all losses,fmt_Blitz & late_in_session & this_game_was_a_rematch,3.2002,3.1854,3.1773,3.172,3.17
+all losses,late_in_session & lost_as_black & this_game_was_a_rematch,3.0945,3.0821,3.0751,3.07,3.068
+all losses,late_in_session & lost_to_higher_rated & this_game_was_a_rematch,3.2834,3.273,3.2691,3.2698,3.2709
+all losses,late_in_session & lost_to_lower_rated & this_game_was_a_rematch,3.0957,3.0892,3.0883,3.0867,3.0852
+all losses,late_in_session & low_clock_at_end & this_game_was_a_rematch,3.0982,3.0853,3.0777,3.0735,3.0714
+all losses,late_in_session & previous_game_won & this_game_was_a_rematch,3.1926,3.1793,3.1713,3.1659,3.1636
+all losses,late_in_session & resigned & this_game_was_a_rematch,3.1767,3.1635,3.1559,3.1506,3.1491
+all losses,lost_to_higher_rated & previous_game_won & this_game_was_a_rematch,3.1315,3.1244,3.1218,3.1192,3.1183
+fresh pairings,checkmated,1.1466,1.1445,1.144,1.1435,1.1434
+fresh pairings,checkmated & lost_to_higher_rated,1.1534,1.1552,1.159,1.1598,1.16
+fresh pairings,checkmated & lost_to_lower_rated,1.2803,1.2835,1.286,1.289,1.2903
+fresh pairings,checkmated & queen_blunder,1.1641,1.1624,1.1621,1.1622,1.1622
+fresh pairings,checkmated & short_game,1.3766,1.3713,1.3696,1.3672,1.3662
+fresh pairings,early_queen_blunder,1.1943,1.1935,1.1915,1.191,1.1911
+fresh pairings,lost_as_black & lost_to_lower_rated & resigned,1.1285,1.1332,1.1341,1.1368,1.137
+fresh pairings,lost_as_black & queen_blunder & resigned,1.1839,1.1829,1.1815,1.1803,1.1799
+fresh pairings,queen_blunder & reached_endgame & resigned,1.1819,1.1804,1.1794,1.1788,1.1787
+fresh pairings,queen_blunder & resigned,1.168,1.1667,1.1655,1.1645,1.1643

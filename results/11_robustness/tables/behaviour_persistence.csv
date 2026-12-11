@@ -1,0 +1,11 @@
+,players,spearman_week1_week2
+pace index (clock use),49258.0,0.8275
+games per session,49265.0,0.8119
+quit after a loss,49257.0,0.7976
+RQ1: rematch after a loss,49257.0,0.7443
+opening variety,49265.0,0.7348
+timeout-loss rate,49265.0,0.7324
+RQ3: new-opening rate,49265.0,0.6028
+RQ2: pace reaction,38724.0,0.0734
+tilt (after L − after W),42886.0,0.0076
+score vs expected,49265.0,-0.1856

@@ -1,0 +1,4 @@
+format,sessions,mean_games,median_games,share_single_game_pct,median_minutes
+Blitz,2351982,3.56,2.0,37.83,14.02
+Rapid,1053417,2.69,2.0,43.96,19.73
+Classical,294114,2.19,1.0,51.81,28.8

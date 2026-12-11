@@ -1,0 +1,4 @@
+format,games,first_game_utc,last_game_utc,with_clock_%,median_plies,format_labels,time_forfeit_%,unique_time_controls,duplicate_game_ids
+Classical,315336,2018-05-31 22:00:15,2018-06-15 23:59:59,100.0,54.0,Classical,12.82,347,0
+Rapid,1411240,2018-05-31 22:00:02,2018-06-15 23:59:54,100.0,61.0,Rapid,14.53,334,0
+Blitz,4202219,2018-05-31 22:00:01,2018-06-15 23:59:59,100.0,64.0,Blitz,25.87,74,0

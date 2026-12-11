@@ -1,0 +1,5 @@
+,rematch_after_loss,rematch_after_loss,pace_reaction,pace_reaction,new_opening_rate,new_opening_rate,tilt,tilt,stop_after_loss,stop_after_loss
+,mean,sem,mean,sem,mean,sem,mean,sem,mean,sem
+cluster,,,,,,,,,,
+0,0.16417,0.00067,-0.77181,0.00298,0.27224,0.0005,0.00952,0.00059,0.34624,0.00082
+1,0.11488,0.00072,-0.89779,0.00472,0.31647,0.00074,-0.00026,0.00099,0.44675,0.00118

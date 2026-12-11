@@ -1,0 +1,25 @@
+,auc_drop,sd,group
+prior_rematch_rate,0.186613,0.001411,player history
+lost_on_time,0.084188,0.001365,in-game
+own_clock_left,0.045988,0.000487,in-game
+game_was_rematch,0.038972,0.000595,context
+opp_clock_left,0.00561,0.00017,in-game
+checkmated,0.004855,0.000155,in-game
+prior_losses,0.004851,0.0001,player history
+format,0.004552,0.00012,context
+game_length,0.003828,0.000238,in-game
+rating,0.002154,4.2e-05,in-game
+streak_type,0.001713,8.4e-05,context
+resigned,0.001482,0.000127,in-game
+final_material,0.001422,6.3e-05,in-game
+rating_gap,0.001296,5.5e-05,in-game
+minutes_since_prev_game,0.001115,4.5e-05,context
+prior_games,0.000879,7.6e-05,player history
+game_in_session,0.000844,3.9e-05,context
+hour_utc,0.00045,8.2e-05,context
+max_lead_held,0.000399,5.9e-05,in-game
+early_queen_blunder,0.000131,1.6e-05,in-game
+reached_endgame,0.000121,3.8e-05,in-game
+lost_as_black,5.7e-05,1.4e-05,in-game
+queen_blunder,2e-05,2.2e-05,in-game
+streak_len,-7e-06,2e-05,context

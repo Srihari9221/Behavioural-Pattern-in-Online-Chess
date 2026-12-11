@@ -1,0 +1,4 @@
+format,checkmate,resignation,timeout,timeout_draw,draw_agreed,repetition,stalemate,insufficient_material,fifty_moves,unknown
+Blitz,26.14,44.41,25.19,0.68,0.4,1.56,0.82,0.78,0.02,0.0
+Rapid,29.34,52.18,14.17,0.36,0.73,1.4,0.94,0.85,0.03,0.0
+Classical,30.7,52.32,12.6,0.22,1.53,1.01,0.92,0.68,0.02,0.0

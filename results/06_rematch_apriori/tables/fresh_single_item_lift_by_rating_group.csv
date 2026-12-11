@@ -1,0 +1,16 @@
+,<1200,1200-1599,1600-1999,2000+
+early_queen_blunder,1.364,1.415,1.325,1.197
+checkmated,1.293,1.211,1.129,1.059
+queen_blunder,1.114,1.134,1.132,1.059
+resigned,0.982,1.039,1.068,1.075
+lost_to_lower_rated,1.026,1.084,0.996,0.846
+reached_endgame,0.999,1.009,1.016,1.019
+lost_to_higher_rated,1.022,1.103,0.984,1.098
+lost_as_black,1.016,1.018,1.008,0.996
+long_game,0.913,0.951,0.945,0.961
+low_clock_at_end,0.961,0.919,0.953,1.008
+opponent_low_clock_at_end,0.912,0.9,0.948,0.993
+lost_winning_position,1.002,0.985,1.008,0.992
+short_game,0.998,0.993,0.967,0.952
+lost_on_time_while_ahead,0.863,0.813,0.871,0.895
+lost_on_time,0.61,0.611,0.713,0.811

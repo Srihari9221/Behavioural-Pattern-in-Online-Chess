@@ -1,0 +1,4 @@
+format,player_games_with_>=10_prior_games_same_colour,new_opening_family_%,median_prior_games_with_this_opening
+Blitz,6303249,21.06,4.0
+Rapid,1855686,24.72,3.0
+Classical,323412,29.43,2.0

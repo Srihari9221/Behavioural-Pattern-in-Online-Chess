@@ -1,0 +1,25 @@
+,all losses,no provisional players,kept playing within 5 min
+this_game_was_a_rematch,2.623,2.602,2.278
+late_in_session,1.427,1.418,1.147
+checkmated,1.131,1.13,1.075
+fmt_Blitz,1.096,1.092,1.034
+lost_to_higher_rated,1.088,1.081,1.099
+lost_to_lower_rated,1.08,1.075,1.078
+early_queen_blunder,1.06,1.079,0.971
+resigned,1.055,1.053,0.997
+long_game,1.049,1.044,1.07
+previous_game_won,1.045,1.039,1.025
+queen_blunder,1.041,1.046,1.035
+reached_endgame,1.037,1.034,1.044
+opponent_low_clock_at_end,1.026,1.02,1.014
+low_clock_at_end,1.021,1.017,0.997
+lost_as_black,1.009,1.009,1.001
+lost_winning_position,0.98,0.976,1.002
+second_loss_in_row,0.968,0.969,0.977
+lost_on_time_while_ahead,0.883,0.879,0.928
+short_game,0.88,0.885,0.871
+fmt_Rapid,0.81,0.808,0.919
+lost_on_time,0.722,0.726,0.887
+first_game_of_session,0.664,0.664,0.804
+fmt_Classical,0.564,0.571,0.776
+(base rematch rate %),16.011944902051205,16.195568596828643,27.778212545648078

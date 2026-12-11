@@ -1,0 +1,5 @@
+color,opening,n,mean,ci
+black,familiar,3239530,-0.01812,0.00052
+black,unfamiliar,999582,-0.02138,0.00093
+white,familiar,3361745,0.01868,0.00051
+white,unfamiliar,881490,0.01456,0.00099

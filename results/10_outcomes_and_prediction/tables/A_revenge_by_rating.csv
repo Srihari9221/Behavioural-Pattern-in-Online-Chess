@@ -1,0 +1,9 @@
+rating_group,situation,n,mean,ci
+<1200,new opponent,422208,0.02318,0.00142
+<1200,revenge rematch (same opponent),94732,0.01945,0.00292
+1200-1599,new opponent,1255759,0.00575,0.00084
+1200-1599,revenge rematch (same opponent),353462,0.01233,0.00156
+1600-1999,new opponent,999910,0.0003,0.00093
+1600-1999,revenge rematch (same opponent),377244,0.00529,0.00151
+2000+,new opponent,151434,-0.01021,0.00234
+2000+,revenge rematch (same opponent),83249,0.00263,0.00316
